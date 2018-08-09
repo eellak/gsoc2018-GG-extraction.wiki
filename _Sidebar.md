@@ -1,4 +1,4 @@
-* ### Description
+* ### Home
 * ### Install
 * ### CLI Tools
 * ### Outline
