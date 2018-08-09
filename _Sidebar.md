@@ -1,7 +1,13 @@
 *  **Project**
    * [Description](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Description/)
    * [Implementation](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation/)
-* **Install**
 * **CLI Tools**
-* **API Documentation**
+   * [Fetch](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Fetch/)
+   * [Convert](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Convert/)
+* **Operation**
+   * [Install](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Install/)
+   * [Use](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Use/)
+   * [API](https://github.com/eellak/gsoc2018-GG-extraction/wiki/API/)
 * **Future Work**
+   * [Ideas](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Ideas/)
+   * [Contribute](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Ideas/)
