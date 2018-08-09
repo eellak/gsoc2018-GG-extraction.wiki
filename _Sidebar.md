@@ -1,4 +1,4 @@
-* ### Home
+* ### Project
 * ### Install
 * ### CLI Tools
 * ### Outline
