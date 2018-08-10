@@ -10,5 +10,5 @@
    * [Use](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Use/)
    * [API](https://github.com/eellak/gsoc2018-GG-extraction/wiki/API/)
 * **Future Work**
-   * [Ideas](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Ideas/)
+   * [Improvement Ideas](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Improvement-Ideas)
    * [Contribute](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Contribute/)
