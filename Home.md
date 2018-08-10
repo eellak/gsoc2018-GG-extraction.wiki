@@ -13,3 +13,6 @@ and other useful data from Greek Government Gazette documents.
 A [GFOSS – Open Technologies Alliance](https://gfoss.eu/) project as part of [Google's SoC 2018](https://summerofcode.withgoogle.com/).
 
 **Mentors**: [Iraklis Varlamis](https://www.dit.hua.gr/~varlamis/), [Theodoros Karounos](https://www.linkedin.com/in/tgkarounos/) and [Sarantos Kapidakis](http://thalassa.ionio.gr/staff/sarantos/homepage2.html)
+
+
+**Many thanks to them** for their help, tips and guidance throughout the project.
