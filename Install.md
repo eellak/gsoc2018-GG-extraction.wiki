@@ -2,13 +2,13 @@ To install, simply `git clone` this [repo](https://github.com/eellak/gsoc2018-GG
 
 **Set** the **setup** module as an **executable**:  
   
-```sh
+```kotlin
 chmod -x setup.py
 ```
 
 And **run it**:  
 
-```sh 
+```kotlin
 ./setup.py
 ```
 
