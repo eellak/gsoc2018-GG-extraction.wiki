@@ -1,11 +1,10 @@
-# Extracting Unit - RespAs Associations
+# Unit - RespAs Associations Extraction
    For the purpose of detecting and extracting rough Unit of PAOrgs - RespAs pairs (as outlined in the 
    _Description_)
-   a set of RespA classifiers were formulated and trained for (for detection) and a set of custom extraction 
-   methods (that exploit the former) were implemented for finding specific Unit-RespA sections in raw text.
+   a set of [RespA Classifiers](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation#respa-classifiers) were formulated and trained for (for detection) and a set of custom [Extraction Methods](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation#extraction-methods) (that exploit the former) were implemented for finding specific Unit-RespA sections in raw text.
 
 * ## RespA Classifiers
-  Three classifiers are available with an increasing detection-level of granularity: an Issue, an Article and a Paragraph classifier
+  Three classifiers are available with an increasing detection-level of granularity: an [Issue and Article](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation#issue-and-article-classifiers) and a [Paragraph Classifier](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation#paragraph-classifier)
 
 1. ### **Issue and Article Classifiers**  
      These clfs were trained with data contained within RespA and non-RespA related and Articles, GG PAOrg 
@@ -85,7 +84,7 @@
 
      For prediction, a unigram and a bigram dictionary is created for the given text and each is compared, using a [cosine similarity](https://en.wikipedia.org/wiki/Cosine_similarity) metric, to the two corresponding big dictionaries of the RespA and non-RespA training data and a dual result is returned signifying the similarity to each RespA or non-RespA dictionary.
 
-     For instance, the return value: 
+     For example, the return value: 
 
      > (True, False)
      
@@ -96,19 +95,131 @@
 * ## Extraction Methods
      After manually analyzing different GG PAOrg Pres. Decree Issues methods for extracting the required associations were formulated based on the semi-manual methods mentioned above.
 
-     Examples of the three most common Unit-RespAs occurrences:    
+     Examples of the three most common Unit-RespAs occurrences:     
+      
 <p align="center">
-  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Case_1.png"/>
-</p>      
-
-<p align="center">
-  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Case_2.png"/>
+  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Unit-RespAs_Associations_Extraction/Case_1.png"/> <b>,</b>
 </p>
-
+     
 <p align="center">
-  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Case_3.png"/>
+  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Unit-RespAs_Associations_Extraction/Case_2.png"/>
+</p>
+<p align="center">
+<b><i>and</i></b>
+</p>
+<p align="center">
+  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Unit-RespAs_Associations_Extraction/Case_3.png"/>
 </p>
 
 On which specific heuristics are used to roughly find any lists containing RespAs and to disentangle Unit sections from them into [OrderedDict](https://docs.python.org/2/library/collections.html#collections.OrderedDict), [JSON](https://en.wikipedia.org/wiki/JSON) or [XML](https://en.wikipedia.org/wiki/XML) data which can then be exported.
 
-# Extracting Metadata
+# Metadata Extraction
+   To accommodate a more general extraction scheme, simple regex-based methods were implemented to extract 
+[Decision Contents and Summaries](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation#contents-and-summaries), [Numbers](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation#numbers), [Prerequisites](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation#prerequisites), [Bodies](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation#bodies), [Signing info](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation#signing_info) and general Issue [Articles](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation#articles), [Numbers](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation#numbers), [Publication Dates](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation#publication_dates), [Categories](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation#categories), [Types](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation#types), [Mentioned Issues](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation#mentioned_issues), [Serial Numbers](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation#serial_numbers).
+
+* ## For Decision Issues
+<p align="center">
+<i><h3 align="center">Contents and Summaries:</h3></i>
+</p>
+<p align="center">
+  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Metadata_Extraction/Dec_Contents_and_Summaries.png"/>
+</p>  
+<p align="center">
+<i><h3 align="center">Numbers:</h3></i>
+</p>
+<p align="center">
+  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Metadata_Extraction/Dec_nums.png"/>
+</p> 
+<p align="center">
+<i><h3 align="center">Prerequisites:</h3></i>
+</p>
+<p align="center">
+  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Metadata_Extraction/Dec_prereqs.png"/>
+</p> 
+<p align="center">
+<i><h3 align="center">Bodies:</h3></i>
+</p>
+<p align="center">
+  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Metadata_Extraction/Dec_bodies.png"/>
+</p> 
+<p align="center">
+<i><h3 align="center">Signing info:</h3></i>
+</p>
+<p align="center">
+  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Metadata_Extraction/Dec_Date_location_and_signees.png"/>
+</p>  
+
+* ## For general Issues
+
+<p align="center">
+<i><h3 align="center">Articles:</h3></i>
+</p>
+
+<p align="center">
+  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Metadata_Extraction/Issue_articles.png"/>
+</p>
+
+<p align="center">
+<i><h3 align="center">Numbers:</h3></i>
+</p>
+
+<p align="center">
+  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Metadata_Extraction/Issue_nums.png"/>
+</p>  
+
+<p align="center">
+<i><h3 align="center">Publication Dates:</h3></i>
+</p>
+
+<p align="center">
+  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Metadata_Extraction/Issue_publ_dates.png"/>
+</p>
+
+<p align="center">
+<i><h3 align="center">Categories:</h3></i>
+</p>
+
+<p align="center">
+  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Metadata_Extraction/Issue_categories.png"/>
+</p>
+
+<p align="center">
+<i><h3 align="center">Types:</h3></i>
+</p>
+
+<p align="center">
+  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Metadata_Extraction/Issue_types.png"/>
+</p>
+
+<p align="center">
+<i><h3 align="center">Mentioned Issues:</h3></i>
+</p>
+
+<p align="center">
+  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Metadata_Extraction/Issue_mentioned_issues.png"/>
+</p>
+
+<p align="center">
+<i><h3 align="center">Serial Numbers:</h3></i>
+</p>
+
+<p align="center">
+  <img src="https://github.com/eellak/gsoc2018-GG-extraction/blob/master/docs/Description_pics/Metadata_Extraction/Issue_serial_numbers.png"/>
+</p>
+
+# Extras
+Moreover, you can also get an approximative list of PAOrgs from any type of GG Issue in the form of, e.g.:
+
+> [{'Κανονισμός Λειτουργίας Ενιαίας Ανεξάρτητης Αρχής Δημοσίων Συμβάσεων': ['ΕΝΙΑΙΑ ΑΝΕΞΑΡΤΗΤΗ ΑΡΧΗ ΔΗΜΟΣΙΩΝ ΣΥΜΒΑΣΕΩΝ ']}, {'Εθνικό Tυπογραφείο': ['ΕΘΝΙΚΟ ΤΥΠΟΓΡΑΦΕΙΟ']}, {'Υπουργού Ανάπτυξης Ανταγωνιστικότητας': ['ΥΠΟΥΡΓΕΙΟ ΑΝΑΠΤΥΞΗΣ ΚΑΙ ΑΝΤΑΓΩΝΙΣΤΙΚΟΤΗΤΑΣ']}, {'Τον ΚΑΔ': ['ΕΤΟΣ ΚΟΑ']}, {'Οργανισμός Ενιαίας Ανεξάρτητης Αρχής Δημοσίων Συμβάσεων': ['ΕΝΙΑΙΑ ΑΝΕΞΑΡΤΗΤΗ ΑΡΧΗ ΔΗΜΟΣΙΩΝ ΣΥΜΒΑΣΕΩΝ ']}, {'Υπουργείο Διοικητικής Ανασυγκρότησης': ['ΥΠΟΥΡΓΕΙΟ ΔΙΟΙΚΗΤΙΚΗΣ ΑΝΑΣΥΓΚΡΟΤΗΣΗΣ', 'ΥΠΟΥΡΓΕΙΟ ΕΣΩΤΕΡΙΚΩΝ ΚΑΙ ΔΙΟΙΚΗΤΙΚΗΣ ΑΝΑΣΥΓΚΡΟΤΗΣΗΣ']}, {'Ενιαία Ανεξάρτητη Αρχή Δημοσίων Συμβάσεων': ['ΕΝΙΑΙΑ ΑΝΕΞΑΡΤΗΤΗ ΑΡΧΗ ΔΗΜΟΣΙΩΝ ΣΥΜΒΑΣΕΩΝ ']}, {'Υπουργού Οικονομίας Ανάπτυξης': ['ΥΠΟΥΡΓΕΙΟ ΟΙΚΟΝΟΜΙΑΣ ΚΑΙ ΑΝΑΠΤΥΞΗΣ', 'ΥΠΟΥΡΓΕΙΟ ΟΙΚΟΝΟΜΙΑΣ, ΑΝΑΠΤΥΞΗΣ ΚΑΙ ΤΟΥΡΙΣΜΟΥ']}, {'Υπουργού Οικονομίας': ['ΥΠΟΥΡΓΕΙΟ ΟΙΚΟΝΟΜΙΚΩΝ']}, {'Υπουργών Οικονομίας': ['ΥΠΟΥΡΓΕΙΟ ΟΙΚΟΝΟΜΙΚΩΝ']}, {'Το Εθνικό Τυπογραφείο': ['ΕΘΝΙΚΟ ΤΥΠΟΓΡΑΦΕΙΟ']}, {'ΕΝΙΑΙΑ ΑΝΕΞΑΡΤΗΤΗ ΑΡΧΗ ΔΗΜΟΣΙΩΝ ΣΥΜΒΑΣΕΩΝ Έχοντας': ['ΕΝΙΑΙΑ ΑΝΕΞΑΡΤΗΤΗ ΑΡΧΗ ΔΗΜΟΣΙΩΝ ΣΥΜΒΑΣΕΩΝ ']}, {'Δημοσίων Συμβάσεων': ['ΔΗΜΟΣ ΣΥΜΗΣ', 'ΔΗΜΟΣ ΣΕΡΡΩΝ']}, {'Ενιαίας Ανεξάρτητης Αρχής Δημοσίων Συμβάσεων': ['ΕΝΙΑΙΑ ΑΝΕΞΑΡΤΗΤΗ ΑΡΧΗ ΔΗΜΟΣΙΩΝ ΣΥΜΒΑΣΕΩΝ ']}]
+
+
+Through [spacy's Greek Support](https://github.com/eellak/gsoc2018-spacy)
+fetching an spacy.nlp instance is also available for performing various [NLP tasks](https://spacy.io/usage/).
+
+In addition, you can easily fetch text analysis data through a method that makes an API request to [text-analysis](https://github.com/eellak/text-analysis)'s web app: http://nlp.wordgames.gr/
+
+---
+
+**For more information on the specifics of the aforementioned functionalities or how to use them and more, please visit: [Use](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Use) or [API](https://github.com/eellak/gsoc2018-GG-extraction/wiki/API)**.
+
+**Since these methods are not perfect, any [contribution](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Contribute) is more than welcome**.
