@@ -6,7 +6,7 @@ Before using make sure you have installed the required `pdfminer.six` dependency
 
 Set the module as an executable:
 
-```sh
+```haskell
 chmod -x convert.py
 ```
 
