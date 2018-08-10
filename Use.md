@@ -3,7 +3,7 @@ First, make sure you've [Installed](https://github.com/eellak/gsoc2018-GG-extrac
 # 1. Fetch texts
 Use the [Fetch tool](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Fetch) or navigate to http://www.et.gr/index.php/anazitisi-fek to gather the Issues of your interest.
 # 2. Convert and get Issue text
-Although the [Convert tool](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Fetch) can be used for batch conversion for this procedure, it is easier to just use the in-built method of the `parser` module, `get_txt(file_name, pdf_path, txt_path)` which converts the given `.pdf` file to `.txt` (if the .txt doesn't exist in the given txt_path) and reads its contents:
+Although the [Convert tool](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Fetch) can be used for batch conversion for this procedure, it is easier to just use the in-built method of the `parser` module, `get_txt(file_name, pdf_path, txt_path)` which converts the given `.pdf` file to `.txt` (if the `.txt` doesn't exist in the given txt_path) and reads its contents:
 ```python
 >> from main.parser import Parser
 >> parser = Parser()
@@ -103,7 +103,9 @@ Using [spacy's Greek models](https://github.com/eellak/gsoc2018-spacy):
 >> displacy.serve(doc, style='dep')
 # etc.
 ```
+---
 
-**For implementation and method details we highly recommend you check out [Implementation](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation) and [API](https://github.com/eellak/gsoc2018-GG-extraction/wiki/API).**
+**For implementation and method details we highly recommend you check out  
+[Implementation](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation) and [API](https://github.com/eellak/gsoc2018-GG-extraction/wiki/API).**
 
 **Since these methods are not perfect, any [Contribution](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Contribution) is more than welcome.**
