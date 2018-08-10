@@ -1,6 +1,6 @@
 # Convert GG Issues
 
-This tool Converts GG Issue documents from .pdf to .txt. 
+This tool, located at [`scripts/`](https://github.com/eellak/gsoc2018-GG-extraction/blob/master/scripts), Converts GG Issue documents from .pdf to .txt. 
 
 Before using make sure you have installed the required `pdfminer.six` dependency through [Installation](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Install) and `pdf2txt.py` works as an executable from the command line. Otherwise, try [downloading it](https://github.com/pdfminer/pdfminer.six/blob/master/tools/pdf2txt.py).
 
