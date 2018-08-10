@@ -8,6 +8,7 @@
 * **Operation**
    * [Install](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Install/)
    * [Use](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Use/)
+   * [Testing](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Testing)
    * [API](https://github.com/eellak/gsoc2018-GG-extraction/wiki/API/)
 * **Future Work**
    * [Improvement Ideas](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Improvement-Ideas)
