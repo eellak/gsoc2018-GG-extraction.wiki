@@ -1,1 +1,27 @@
-Upcoming...
+To install, simply `git clone` this [repo](https://github.com/eellak/gsoc2018-GG-extraction.git) and in its directory:  
+
+**Set** the **setup** module as an **executable**:  
+  
+```sh
+chmod -x setup.py
+```
+
+And **run it**:  
+
+```sh 
+./setup.py
+```
+
+This will install the following dependencies:
+```sh 
+chromedriver
+pdfminer.six
+selenium
+bs4
+openpyxl
+sklearn
+pandas
+scipy
+spacy
+dicttoxml
+```
