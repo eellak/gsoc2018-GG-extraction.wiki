@@ -1,7 +1,8 @@
-In order to Fetch GG Issues documents you can either visit http://www.et.gr/index.php/anazitisi-fek and download them manually  
+# Fetch GG Issues
+In order to Fetch GG Issue documents you can either visit http://www.et.gr/index.php/anazitisi-fek and download them manually  
 or use this CLI tool, located at [scripts](https://github.com/eellak/gsoc2018-GG-extraction/blob/master/scripts), which automatically downloads from ET.
 
-Before using make sure you have installed the required dependencies: selenium and ChromeDriver through [installation](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Install).  
+Before using make sure you have installed the required dependencies: `selenium` and `ChromeDriver` through [Installation](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Install).  
 
 Set the module as an executable:
 
