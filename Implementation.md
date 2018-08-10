@@ -222,4 +222,4 @@ In addition, you can easily fetch text analysis data through a method that makes
 
 **For more information on the specifics of the aforementioned functionalities or how to use them and more, please visit: [Use](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Use) or [API](https://github.com/eellak/gsoc2018-GG-extraction/wiki/API)**.
 
-**Since these methods are not perfect, any [contribution](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Contribute) is more than welcome**.
+**Since these methods are not perfect, any [Contribution](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Contribute) is more than welcome**.
