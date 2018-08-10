@@ -3,7 +3,8 @@
 - Add db support
 - Resolve metadata extractor issues (mentioned in Issues tab)
 - Debug and fix signee extraction
-- Add decision detection in RespA Decision Issues (ΦΕΚ Αποφάσεων που περιέχουν αναθέσεις αρμοδιοτήτων/καθηκόντων)
+- Extend RespA section detection in RespA Decision Issues  
+(ΦΕΚ Αποφάσεων που περιέχουν αναθέσεις αρμοδιοτήτων/καθηκόντων)
 - Devise a non-manual detection scheme using only the ML classifiers
 - Attempt a merge with one or more great relevant projects such as:  
   - [diavgeiaRedefined](https://github.com/ThemisB/diavgeiaRedefined)  
