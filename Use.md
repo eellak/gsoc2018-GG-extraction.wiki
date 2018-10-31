@@ -7,7 +7,7 @@ Although the [Convert tool](https://github.com/eellak/gsoc2018-GG-extraction/wik
 ```python
 >> from main.parser import Parser
 >> parser = Parser()
->> txt = parser.get_txt('file_name_w/o_extension', '/path/to/pdf/', '/path/to/txt')
+>> txt = parser.get_txt('file_name_without_extension', '/path/to/pdf/', '/path/to/txt')
 ```
 # 3. Unit - RespAs Associations Extraction
 [Get](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Use/_edit#1-fetch-texts) and [Convert](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Use/_edit#2-convert-and-get-issue-text) a GG PAOrg Presidential Decree Issue (ΦΕΚ Π.Δ. Οργανισμός ...) and
